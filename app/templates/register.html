@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Crear cuenta{% endblock %}
+{% block content %}
+<h1>Crear cuenta</h1>
+<form method="post" class="panel narrow">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label>Usuario <input name="username" maxlength="30" required autocomplete="username">
+    <small>3 a 30 caracteres: letras, números o guion bajo.</small></label>
+  <label>Correo <input name="email" type="email" maxlength="254" required autocomplete="email"></label>
+  <label>Contraseña <input name="password" type="password" maxlength="128" required autocomplete="new-password">
+    <small>Mínimo 10 caracteres con mayúscula, minúscula, número y símbolo.</small></label>
+  <label>Repite la contraseña <input name="confirm" type="password" maxlength="128" required autocomplete="new-password"></label>
+  <button type="submit">Crear cuenta</button>
+</form>
+{% endblock %}

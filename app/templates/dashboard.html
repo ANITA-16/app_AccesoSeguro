@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Panel{% endblock %}
+{% block content %}
+<h1>Hola, {{ g.user.username }}</h1>
+<div class="panel">
+  <p>Correo: {{ g.user.email }}</p>
+  <p>Rol: <strong>{{ g.user.role }}</strong></p>
+  {% if g.user.role == 'admin' %}
+    <p>Como administrador puedes gestionar usuarios y consultar la bitácora de seguridad.</p>
+  {% else %}
+    <p>Tu cuenta tiene acceso de usuario estándar.</p>
+  {% endif %}
+</div>
+{% endblock %}

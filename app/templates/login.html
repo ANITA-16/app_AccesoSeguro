@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Iniciar sesión{% endblock %}
+{% block content %}
+<h1>Iniciar sesión</h1>
+<form method="post" class="panel narrow">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <label>Usuario <input name="username" maxlength="30" required autofocus autocomplete="username"></label>
+  <label>Contraseña <input name="password" type="password" maxlength="128" required autocomplete="current-password"></label>
+  <button type="submit">Entrar</button>
+</form>
+{% endblock %}
