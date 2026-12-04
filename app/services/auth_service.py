@@ -44,7 +44,7 @@ def login(username, password):
     """Devuelve (token_de_sesion, None) si entra, o (None, mensaje_de_error)."""
     config = current_app.config
     username = username.strip()[:30]
-    user = user_repository.get_by_username(username)
+    user = user_repository.get_by_username(username) #lee failed_attempts
     valid = _password_matches(user["password_hash"] if user else _DUMMY_HASH, password)
 
     if user is None:
@@ -65,12 +65,12 @@ def login(username, password):
 
 
 def _register_failure(user, config):
-    attempts = user["failed_attempts"] + 1
+    attempts = user["failed_attempts"] + 1   #calcula en memoria
     if attempts >= config["MAX_FAILED_ATTEMPTS"]:
         user_repository.set_failed_attempts(user["id"], 0, utc_iso(config["LOCK_MINUTES"]))
         audit_service.log("ACCOUNT_LOCKED", f"Bloqueo por {attempts} intentos fallidos", user["id"])
     else:
-        user_repository.set_failed_attempts(user["id"], attempts)
+        user_repository.set_failed_attempts(user["id"], attempts)  #escribe el valor
         audit_service.log("LOGIN_FAILED", f"Contraseña incorrecta (intento {attempts})", user["id"])
 
 
