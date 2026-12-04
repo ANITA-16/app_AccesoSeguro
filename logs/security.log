@@ -140,3 +140,131 @@
 2026-12-03 21:20:53,641 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 3)
 2026-12-03 21:20:53,733 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
 2026-12-03 21:21:46,717 event=LOGIN_OK user_id=3 ip=127.0.0.1 detail=Inicio de sesión
+2026-12-03 21:52:52,434 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,514 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,562 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,639 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,674 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,717 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,751 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,830 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,860 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,890 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:52,921 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:52,969 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:53,077 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:53,115 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:53,140 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:53,166 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,311 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:53,340 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,376 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,404 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,579 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 1)
+2026-12-03 21:52:53,637 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,702 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,733 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,805 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,842 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,861 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:53,914 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,013 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,041 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,061 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,075 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,101 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,138 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,181 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,199 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,213 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,230 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,291 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 21:52:54,306 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta (intento 2)
+2026-12-03 22:38:55,275 event=LOGIN_FAILED user_id=2 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:39:33,755 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:40:09,768 event=LOGIN_OK user_id=3 ip=127.0.0.1 detail=Inicio de sesión
+2026-12-03 22:44:56,573 event=LOGOUT user_id=3 ip=127.0.0.1 detail=Cierre de sesión
+2026-12-03 22:45:07,223 event=ACCOUNT_LOCKED user_id=3 ip=127.0.0.1 detail=Bloqueo por intentos fallidos agotados
+2026-12-03 22:45:07,296 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,304 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,388 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,437 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,450 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,486 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,637 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,667 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:45:07,682 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,718 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,750 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:45:07,763 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,825 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,835 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,887 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,905 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,919 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:07,997 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,070 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,093 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,138 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,157 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,170 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,217 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,224 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,239 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,281 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,330 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,356 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,373 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,408 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,418 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,437 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,450 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:45:08,468 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:45:08,510 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,568 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,589 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:08,618 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:45:21,901 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:25,291 event=LOGIN_OK user_id=3 ip=127.0.0.1 detail=Inicio de sesión
+2026-12-03 22:48:57,323 event=ACCOUNT_LOCKED user_id=3 ip=127.0.0.1 detail=Bloqueo por intentos fallidos agotados
+2026-12-03 22:48:57,414 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:48:57,442 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:48:57,490 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:57,551 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:48:57,643 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:57,823 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:57,877 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:57,973 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,034 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,092 event=LOGIN_FAILED user_id=3 ip=127.0.0.1 detail=Contraseña incorrecta
+2026-12-03 22:48:58,124 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,162 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,188 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,233 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,264 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,276 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,328 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,358 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,368 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,421 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,454 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,483 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,515 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,529 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,547 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,562 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,594 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,624 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,654 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,687 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,718 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,754 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,798 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,834 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,845 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,854 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,909 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:58,922 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:48:59,018 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente
+2026-12-03 22:49:01,751 event=LOGOUT user_id=3 ip=127.0.0.1 detail=Cierre de sesión
+2026-12-03 22:49:21,580 event=LOGIN_BLOCKED user_id=3 ip=127.0.0.1 detail=Cuenta bloqueada temporalmente

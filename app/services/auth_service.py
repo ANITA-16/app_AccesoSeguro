@@ -40,20 +40,29 @@ def register(username, email, password, confirm, role="user"):
     return []
 
 
+# PARA CORREGUIR V-01 
 def login(username, password):
     """Devuelve (token_de_sesion, None) si entra, o (None, mensaje_de_error)."""
     config = current_app.config
     username = username.strip()[:30]
-    user = user_repository.get_by_username(username) #lee failed_attempts
-    valid = _password_matches(user["password_hash"] if user else _DUMMY_HASH, password)
+    user = user_repository.get_by_username(username)
 
     if user is None:
+        _password_matches(_DUMMY_HASH, password)
         audit_service.log("LOGIN_FAILED", f"Usuario inexistente '{username}'")
         return None, GENERIC_LOGIN_ERROR
-    if user["locked_until"] and user["locked_until"] > utc_iso():
+
+    # El intento se reserva ANTES de comprobar la contraseña y de forma atómica:
+    # así las peticiones simultáneas no pueden saltarse el límite.
+    if not user_repository.reserve_attempt(user["id"], config["MAX_FAILED_ATTEMPTS"], utc_iso()):
+        _password_matches(_DUMMY_HASH, password)  # tiempo de respuesta parecido
+        user_repository.lock_if_exhausted(
+            user["id"], config["MAX_FAILED_ATTEMPTS"], utc_iso(config["LOCK_MINUTES"])
+        )
         audit_service.log("LOGIN_BLOCKED", "Cuenta bloqueada temporalmente", user["id"])
         return None, GENERIC_LOGIN_ERROR
-    if not valid or not user["is_active"]:
+
+    if not _password_matches(user["password_hash"], password) or not user["is_active"]:
         _register_failure(user, config)
         return None, GENERIC_LOGIN_ERROR
 
@@ -65,14 +74,13 @@ def login(username, password):
 
 
 def _register_failure(user, config):
-    attempts = user["failed_attempts"] + 1   #calcula en memoria
-    if attempts >= config["MAX_FAILED_ATTEMPTS"]:
-        user_repository.set_failed_attempts(user["id"], 0, utc_iso(config["LOCK_MINUTES"]))
-        audit_service.log("ACCOUNT_LOCKED", f"Bloqueo por {attempts} intentos fallidos", user["id"])
+    if user_repository.lock_if_exhausted(
+        user["id"], config["MAX_FAILED_ATTEMPTS"], utc_iso(config["LOCK_MINUTES"])
+    ):
+        audit_service.log("ACCOUNT_LOCKED", "Bloqueo por intentos fallidos agotados", user["id"])
     else:
-        user_repository.set_failed_attempts(user["id"], attempts)  #escribe el valor
-        audit_service.log("LOGIN_FAILED", f"Contraseña incorrecta (intento {attempts})", user["id"])
-
+        audit_service.log("LOGIN_FAILED", "Contraseña incorrecta", user["id"])
+#hasta aqui :3
 
 def logout(token, user_id):
     session_repository.delete(_hash_token(token))  # la sesión deja de existir en el servidor
